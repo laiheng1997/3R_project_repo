@@ -13,6 +13,7 @@ def hello_world(message):
 
 
 def add(number):
+    """Add one to the given number."""
     one = 1
     a = number + one
     return a
