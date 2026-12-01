@@ -1,4 +1,3 @@
-
 """CLI script for the threer package."""
 
 import click
