@@ -12,4 +12,6 @@ def hello_world(message):
     return f"Hello world!: {message}"
 
 def add(number):
-    return f"number + 1"
+    one = 1
+    a = number + one
+    return a
