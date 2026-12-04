@@ -11,5 +11,9 @@ def hello_world(message):
     logger.error("This is ERROR level log message")
     return f"Hello world!: {message}"
 
+
 def add(number):
-    return f"number + 1"
+    """Add one to the given number."""
+    one = 1
+    a = number + one
+    return a

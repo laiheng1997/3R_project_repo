@@ -1,15 +1,34 @@
-"""CLI script for the threer package. This will be called on the command line"""
+"""CLI script for the threer package."""
 
 import click
 
-from threer.threer import hello_world
-from threer.threer import add
+from threer.threer import add, hello_world
 
-@click.command()
-@click.option("--message", prompt="message", help="Type a message to say")
 
+@click.group()
 @click.version_option()
-def threer_cli(message):
-    """Example script. This function is referenced in setup.cfg"""
+def threer_cli():
+    """Command-line interface for the threer package."""
+
+
+@threer_cli.command(name="hello")
+@click.option(
+    "--message",
+    prompt="message",
+    help="Type a message to say",
+)
+def hello_cli(message):
+    """Say Hello World."""
     click.echo(hello_world(message))
-    
+
+
+@threer_cli.command(name="add")
+@click.option(
+    "--number",
+    type=int,
+    prompt="number",
+    help="Type a number to add one",
+)
+def add_cli(number):
+    """Add one to the given number."""
+    click.echo(add(number))
